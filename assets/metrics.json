@@ -1,0 +1,13 @@
+{
+  "total_hours": 360,
+  "healthy_baseline_train_hours": 100,
+  "precision": 0.9947,
+  "recall": 0.8545,
+  "unseen_healthy_false_positive_rate": 0.025,
+  "healthy_sec_kwh_per_ton": 3.52,
+  "faulty_sec_kwh_per_ton": 3.83,
+  "avg_recoverable_kw": 4.03,
+  "annual_energy_saved_mwh": 24.15,
+  "annual_cost_saved_eur": 5314.0,
+  "annual_co2_saved_tons": 9.18
+}
